@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NOONA FLIX - 현재 상영작</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="header">
+    <div class="header__inner">
+      <h1 class="logo">NOONA<span>FLIX</span></h1>
+      <nav class="nav">
+        <a href="#" class="nav__link nav__link--active">현재 상영작</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero__overlay"></div>
+      <div class="hero__content">
+        <p class="hero__label">지금 극장에서</p>
+        <h2 class="hero__title">현재 상영 중인 영화</h2>
+        <p class="hero__desc">전 세계 극장에서 상영 중인 최신 영화를 만나보세요.</p>
+      </div>
+    </section>
+
+    <section class="movies">
+      <div class="movies__header">
+        <h3 class="movies__title">Now Playing</h3>
+        <span class="movies__count" id="movieCount"></span>
+      </div>
+
+      <div class="movies__status" id="statusMessage">영화를 불러오는 중...</div>
+
+      <div class="movies__grid" id="movieGrid"></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; 2026 NOONA FLIX. Powered by TMDB API.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
